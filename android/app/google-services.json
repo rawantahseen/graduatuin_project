@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904876981251",
+    "project_id": "graduation-project-ba1b3",
+    "storage_bucket": "graduation-project-ba1b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904876981251:android:08dfb4324cc565a521e236",
+        "android_client_info": {
+          "package_name": "com.example.smart_service_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChZZuZ-LSWc8jbxcSoItyn1t0RP9kGdH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
